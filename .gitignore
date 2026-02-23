@@ -1,0 +1,32 @@
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Generated pipeline outputs (traditional approach)
+extracted_attributes.json
+user_profiles.json
+taxonomy_mappings.json
+recommendations.json
+
+# Generated pipeline outputs (tagset approach)
+tagged_order_histories.json
+tagset_mappings.json
+tagset_recommendations.json
+tagset_evaluation.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
